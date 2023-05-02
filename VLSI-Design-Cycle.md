@@ -6,3 +6,15 @@
 * Time-to-market competition	
 * Cost
 
+## VLSI	Design	Cycle
+
+1. System	specification	
+ 2. Functional	design	 
+3. Logic design	 
+4. Circuit design	
+ 5. Physical design	
+ 6. Design verification	 
+7. Fabrication	
+ 8. Packaging,	testing,	and	debugging
+
+
