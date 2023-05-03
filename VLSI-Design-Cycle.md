@@ -29,6 +29,12 @@
 * Functional design is a crucial stage in the VLSI (Very Large Scale Integration) design flow, where the functional behavior of the integrated circuit 
   (IC) is defined in terms of a hardware description language (HDL) such as Verilog or VHDL.
 * In this stage, the functionality of the system is decomposed into smaller functional blocks that can be described in the HDL.
+ 
+## Logic design
+* Logic design is a key stage in the VLSI (Very Large Scale Integration) design flow, where the behavior of the integrated circuit (IC) is translated into a network of logical gates and their interconnections.
+* The logic design stage builds upon the functional design stage, where the functional behavior of the system is defined in terms of a hardware description language (HDL) such as Verilog or VHDL.
+
+
 
 
 
