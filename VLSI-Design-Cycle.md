@@ -64,6 +64,22 @@
 4. Signal	integrity	and	crosstalk	analysis	
  5. Physical	verification	and	signoff
 
+1.** Partitioning,	floorplanning 	and	placement**
+
+**Partitioning**: 
+* The first step is to partition the chip into smaller blocks or cells, which can be more easily handled during the design process. 
+* The partitioning is based on the functional blocks of the chip and their connectivity.
+
+**Floorplanning**: 
+* The floorplanning step involves defining the overall physical layout of the chip, including the placement of the cells, power and ground connections, and other components.
+* The floorplan takes into account the chip size, the number of cells, and the routing of the interconnects.
+
+**Placement**: 
+* The cells are placed on the chip in accordance with the floorplan. 
+* The placement is optimized to minimize wire length and signal delay, while ensuring that the chip meets the desired performance and power consumption 
+ requirements.
+
+
 
 
 
