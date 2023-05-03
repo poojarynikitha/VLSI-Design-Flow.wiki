@@ -94,11 +94,25 @@
   foundry's manufacturing requirements.
 
 ## Various Design Styles 
-* Programmable	Logic	Devices
+* **Programmable	Logic	Devices**
 
  *Field	Programmable	Gate	Array	(FPGA)
 
   *Gate	Array	
+* **Standard	Cell	(Semi-Custom	Design)**	
+* **Full-Custom	Design**
+
+## Which Design Style to Use? 
+* Basically a	tradeoff among several design parameters.
+
+ *Hardware	cost
+	
+ *Circuit	delay	
+ 
+ *Time required
+
+
+
 
 
 
