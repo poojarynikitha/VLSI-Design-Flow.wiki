@@ -95,8 +95,10 @@
 
 ## Various Design Styles 
 * Programmable	Logic	Devices
-# Field	Programmable	Gate	Array	(FPGA)
-# Gate	Array	
+
+ *Field	Programmable	Gate	Array	(FPGA)
+
+  *Gate	Array	
 
 
 
