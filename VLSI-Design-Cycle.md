@@ -34,6 +34,36 @@
 * Logic design is a key stage in the VLSI (Very Large Scale Integration) design flow, where the behavior of the integrated circuit (IC) is translated into a network of logical gates and their interconnections.
 * The logic design stage builds upon the functional design stage, where the functional behavior of the system is defined in terms of a hardware description language (HDL) such as Verilog or VHDL.
 
+* The logic design stage is critical for ensuring that the integrated circuit correctly implements the desired functionality, while optimizing for performance, power consumption, and manufacturing process.
+* It lays the foundation for the subsequent stages of the VLSI design flow, including physical design and verification.
+
+## Logic verification
+* Logic verification is a crucial stage in the VLSI (Very Large Scale Integration) design flow, where the logic design is rigorously tested to ensure that it correctly implements the desired functionality. 
+* The goal of logic verification is to catch any errors or bugs in the design before the integrated circuit (IC) is fabricated, which can save significant time and cost.
+
+## Circuit design
+* Circuit design is a key stage in the VLSI (Very Large Scale Integration) design flow, where the logic design is translated into a physical layout of 
+  interconnected transistors, resistors, capacitors, and other components. 
+* The goal of the circuit design stage is to create a physical implementation of the logic design that meets the desired performance, power consumption, 
+  and area requirements.
+
+## Circuit verification
+* Circuit verification is an essential stage in the VLSI (Very Large Scale Integration) design flow, where the physical implementation of the circuit is 
+  rigorously tested to ensure that it meets the desired functionality, performance, and reliability requirements.
+* The goal of circuit verification is to catch any errors or bugs in the design before the integrated circuit (IC) is fabricated, which can save 
+  significant time and cost.
+
+## Physical Design 
+* Converts	a circuit description	 into	a geometric	description.	
+     This	description	is	used	for	fabrication	of	the	chip.
+
+* Basic	steps	in	the	physical	design	cycle:	 
+1. Partitioning,	floorplanning 	and	placement	
+ 2. Routing	
+ 3. Static timing analysis
+4. Signal	integrity	and	crosstalk	analysis	
+ 5. Physical	verification	and	signoff
+
 
 
 
