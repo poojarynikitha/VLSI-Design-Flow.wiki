@@ -93,6 +93,13 @@
 * Physical verification signoff is a critical milestone in the design process as it ensures that the chip layout is ready for fabrication and meets the 
   foundry's manufacturing requirements.
 
+## Various Design Styles 
+* Programmable	Logic	Devices
+# Field	Programmable	Gate	Array	(FPGA)
+# Gate	Array	
+
+
+
 
 
 
