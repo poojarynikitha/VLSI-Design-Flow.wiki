@@ -64,7 +64,7 @@
 4. Signal	integrity	and	crosstalk	analysis	
  5. Physical	verification	and	signoff
 
-1.** Partitioning,	floorplanning 	and	placement **
+1.**Partitioning,	floorplanning 	and	placement**
 
 **Partitioning**: 
 * The first step is to partition the chip into smaller blocks or cells, which can be more easily handled during the design process. 
