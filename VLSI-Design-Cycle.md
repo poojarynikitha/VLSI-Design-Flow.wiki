@@ -122,10 +122,12 @@
   *Array	of	logic	cells	connected	via	routing channels.
 
   *Different	types	of cells:
+## Special	I/O	cells.	
+## Logic cells	(Mainly lookup tables(LUT) with	associated	registers).
+*Interconnection	between cells:	
 
 
-
-
+ 
 
 
 
