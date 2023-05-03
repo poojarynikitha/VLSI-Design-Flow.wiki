@@ -126,7 +126,7 @@
 	
 * **Logic cells	(Mainly lookup tables(LUT) with	associated	registers)**.
 
-*Interconnection	between cells:	
+  *Interconnection	between cells:	
 
 
  
