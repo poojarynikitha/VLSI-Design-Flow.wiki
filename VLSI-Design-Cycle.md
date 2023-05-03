@@ -118,12 +118,14 @@
 
 # Field	Programmable Gate Array	(FPGA)
 ## What	does	FPGA	offer?
-###  User	/Field	Programmability.	
+* ** User	/Field	Programmability**.	
   *Array	of	logic	cells	connected	via	routing channels.
 
   *Different	types	of cells:
-## Special	I/O	cells.	
-## Logic cells	(Mainly lookup tables(LUT) with	associated	registers).
+*  **Special	I/O	cells**.
+	
+* **Logic cells	(Mainly lookup tables(LUT) with	associated	registers)**.
+
 *Interconnection	between cells:	
 
 
