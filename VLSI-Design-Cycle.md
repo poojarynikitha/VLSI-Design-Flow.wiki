@@ -79,6 +79,21 @@
 * The placement is optimized to minimize wire length and signal delay, while ensuring that the chip meets the desired performance and power consumption 
  requirements.
 
+2. **Routing**:
+* Once the placement is complete, the routing of the interconnects between the cells is performed. 
+* This involves determining the best paths for the wires, minimizing the number of vias and other routing obstacles, and ensuring that the design meets 
+  timing and other constraints.
+
+3. **Static timing analysis**
+* After completing the placement and routing it needs to check whether the design meets timing constraints or not if not go back and change.
+
+4. ** Physical verification  and signoff**
+* Physical verification signoff is the final stage in the physical verification process of VLSI (Very Large Scale Integration) design flow.
+* It involves a thorough review of the physical verification results, followed by a formal approval of the design for manufacturing. 
+* Physical verification signoff is a critical milestone in the design process as it ensures that the chip layout is ready for fabrication and meets the 
+  foundry's manufacturing requirements.
+
+
 
 
 
