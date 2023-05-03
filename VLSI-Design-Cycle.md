@@ -114,6 +114,16 @@
 
 
 
+## Optimizing	on these parameters is often conflict
+
+# Field	Programmable Gate Array	(FPGA)
+## What	does	FPGA	offer?
+###  User	/Field	Programmability.	
+  *Array	of	logic	cells	connected	via	routing channels.
+
+  *Different	types	of cells:
+
+
 
 
 
