@@ -119,14 +119,20 @@
 # Field	Programmable Gate Array	(FPGA)
 ## What	does	FPGA	offer?
 * **User	/Field	Programmability**.	
-  *Array	of	logic	cells	connected	via	routing channels.
+  * Array	of	logic	cells	connected	via	routing channels.
 
-  *Different	types	of cells:
-*  **Special	I/O	cells**.
+*  **Different	types	of cells**:
+* Special	I/O	cells.
 	
-* **Logic cells	(Mainly lookup tables(LUT) with	associated	registers)**.
+* Logic cells	(Mainly lookup tables(LUT) with	associated	registers).
 
-  *Interconnection	between cells:	
+* **Interconnection	between cells**:
+* Using SRAM based switches.	
+* Static RAM means inside these there are  small memories from outside we can store some bit pattern in this memory zeros and ones.
+* If we store a 0 some switch will be open If we store one some switch will be closed.
+* In this way we can program an interconnection.
+
+	
 
 
  
