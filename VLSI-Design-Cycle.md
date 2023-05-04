@@ -153,6 +153,11 @@
 * It consists of 2 Look UP Tables of 4 inputs
 
 ## CLB Functionalities
+* Two	4-input function generators	
+  *Implemented using Lookup Tables using **16x1 RAM**
+
+![image](https://user-images.githubusercontent.com/126642704/236114620-cf08c217-c987-48c7-adec-3669c950c7a7.png)
+
 
 
 	
