@@ -171,7 +171,12 @@
 * Two	1-bit	registers	
 * Each can be configured	as flip-flops or latch.
 * Independent clock polarity.	
-* Synchronous and	 asynchronous Set/Reset.   
+* Synchronous and	 asynchronous Set/Reset.  
+
+## Look Up Tables(LUT) 
+
+![image](https://user-images.githubusercontent.com/126642704/236116511-fc6724d7-fa71-43d7-a989-ad0c043937bf.png)
+
 
 
 
