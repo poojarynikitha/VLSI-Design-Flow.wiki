@@ -210,7 +210,19 @@
 ![image](https://user-images.githubusercontent.com/126642704/236119925-4c9fe960-4a10-4fd1-9ffb-157d821e4120.png)
 * There are switch matrices with a finite number of wires that are connected and the switch matrix is also programmable.
 * CLB’s are connected to the wire
-FPGA	Design Flow
+
+## FPGA	Design Flow
+* ** Design Entry**	
+	 * In	schematic,	VHDL,	or	Verilog.	
+	
+* **Implementation**	
+ * Placement 	&	Routing
+	* If we have a good placement routing will be easy  if  a placement is not good routing will fail.
+ *** Bitstream	generation**
+* Is a programming so whatever you  want to program ultimately it is generated in the form of stream of bits 
+		
+ * Analyze	timing, view	layout,	simulation,	etc.
+
 
 
 
