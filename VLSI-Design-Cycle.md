@@ -178,6 +178,20 @@
 ![image](https://user-images.githubusercontent.com/126642704/236116511-fc6724d7-fa71-43d7-a989-ad0c043937bf.png)
 
 
+* Combinatorial Logic is stored in	**16x1 SRAM**	Look	Up Tables(LUTs) in	a **CLB**.
+* Capacity is limited by number of inputs, not	complexity.
+* Choose to use each function  generator as 4-input logic (LUT) or	as  high-speed	RAM. 
+
+## LUT Mapping: Example
+* A function:  **f= A’.B+B’.C.D**	
+* **The mapping process**:
+	 *  Create the	truth	table	of the	4-variable function.
+	 *  Load the output column	into the SRAM corresponding to the LUT.
+	 *  Apply the	function inputs to the LUT	inputs.
+	 * Any	4-variable function	can be realized.
+	 * Netlist to LUT mapping	is an	interesting design tradeoff. 
+
+
 
 
 
