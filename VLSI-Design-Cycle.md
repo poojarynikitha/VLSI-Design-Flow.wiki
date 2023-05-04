@@ -132,6 +132,12 @@
 * If we store a 0 some switch will be open If we store one some switch will be closed.
 * In this way we can program an interconnection.
 
+* ** Using anti-fuse elements**
+* Anti fuse is one time by passing a high current between two points so either we can blow out or we can connect a connection .
+* Anti-fuse  means normally there is no connection so if a high current is flowing then material will be fusing will be melting and a connection will be 
+  established.
+
+
 	
 
 
