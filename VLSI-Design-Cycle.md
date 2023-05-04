@@ -138,12 +138,21 @@
   established.
 
 ## Ease of  Use
-* ** FPGA chips	are manufactured by a number of  vendors:**
+* **FPGA chips	are manufactured by a number of  vendors**
  * Xilinx, Altera,	Actel,	etc.	
 * Products vary widely in capability.	
 * **FPGA development boards and	CAD software available from many sellers**.	
 * Allows rapid prototyping in the laboratory.
 
+![image](https://user-images.githubusercontent.com/126642704/236113665-bf624e1e-acee-4339-983b-ee6e4ad25cbd.png)
+
+## XC4000E Configurable Logic Block
+
+![image](https://user-images.githubusercontent.com/126642704/236113844-2622a385-1024-4766-bcf1-413580d1c87e.png)
+
+* It consists of 2 Look UP Tables of 4 inputs
+
+## CLB Functionalities
 
 
 	
