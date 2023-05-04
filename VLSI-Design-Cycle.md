@@ -190,6 +190,30 @@
 	 *  Apply the	function inputs to the LUT	inputs.
 	 * Any	4-variable function	can be realized.
 	 * Netlist to LUT mapping	is an	interesting design tradeoff. 
+## Area-Delay Trade Off
+
+![image](https://user-images.githubusercontent.com/126642704/236118806-e237d63a-1657-497a-b5b2-161044947571.png)
+
+* **map the given netlist to look up table** 
+* **One way of mapping**
+![image](https://user-images.githubusercontent.com/126642704/236119171-365c27be-bd91-46c7-9593-547f398fb16d.png)
+
+* Maximum up to 4 inputs and one output can be mapped to the LUT.
+* There are 3 LUT with delay 2.
+
+## XC4000X I/O  Block	Diagram 
+
+![image](https://user-images.githubusercontent.com/126642704/236119743-b3db5a5a-2394-4797-bed0-8181a37cb04f.png)
+
+## Xilinx	FPGA	Routing
+
+![image](https://user-images.githubusercontent.com/126642704/236119925-4c9fe960-4a10-4fd1-9ffb-157d821e4120.png)
+* There are switch matrices with a finite number of wires that are connected and the switch matrix is also programmable.
+* CLB’s are connected to the wire
+
+
+
+
 
 
 
