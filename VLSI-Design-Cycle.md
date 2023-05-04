@@ -158,6 +158,25 @@
 
 <img src="https://user-images.githubusercontent.com/126642704/236114620-cf08c217-c987-48c7-adec-3669c950c7a7.png" height="500" width="500">
 
+* In **16*1 RAM** there are 16 words each containing 1 bit.
+* So there will be 4 address lines and one data input or output.
+* In memory locations there will be 16 locations
+* By considering the 4 variable functions **A,B,C,D** based on the truth table there will be 16 columns.
+* To realize some function f of 4 variables construct the truth table and fill up the memory location by output column of the truth table.
+* By applying the input corresponding location will be selected and corresponding output will be generated.
+* So just by modifying the memory we can implement any arbitrary function of 4 variables this is how the programmability comes into CLB’s.
+
+
+* Can	also	implement	16x1	memory.
+* Two	1-bit	registers	
+* Each can be configured	as flip-flops or latch.
+* Independent clock polarity.	
+* Synchronous and	 asynchronous Set/Reset.   
+
+
+
+
+
 
 
 	
