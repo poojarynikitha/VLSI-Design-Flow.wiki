@@ -210,6 +210,7 @@
 ![image](https://user-images.githubusercontent.com/126642704/236119925-4c9fe960-4a10-4fd1-9ffb-157d821e4120.png)
 * There are switch matrices with a finite number of wires that are connected and the switch matrix is also programmable.
 * CLB’s are connected to the wire
+FPGA	Design Flow
 
 
 
