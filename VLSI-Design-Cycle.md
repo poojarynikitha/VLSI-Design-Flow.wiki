@@ -212,13 +212,13 @@
 * CLB’s are connected to the wire
 
 ## FPGA	Design Flow
-* ** Design Entry**	
+* **Design Entry**	
 	 * In	schematic,	VHDL,	or	Verilog.	
 	
 * **Implementation**	
  * Placement 	&	Routing
 	* If we have a good placement routing will be easy  if  a placement is not good routing will fail.
- *** Bitstream	generation**
+ * **Bitstream	generation**
 * Is a programming so whatever you  want to program ultimately it is generated in the form of stream of bits 
 		
  * Analyze	timing, view	layout,	simulation,	etc.
