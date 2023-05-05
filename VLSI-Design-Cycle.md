@@ -204,6 +204,7 @@
 * There are 3 LUT with delay 2.
 
 * **Possibility 2**
+
 ![image](https://user-images.githubusercontent.com/126642704/236380600-eab3fc6c-abd8-4216-bc1b-90fd70195d5d.png)
 
 * In this we have a 4 LUT with delay 3.
