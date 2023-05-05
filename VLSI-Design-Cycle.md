@@ -200,6 +200,19 @@
 ![image](https://user-images.githubusercontent.com/126642704/236119171-365c27be-bd91-46c7-9593-547f398fb16d.png)
 
 
+* Maximum up to 4 inputs and one output can be mapped to the LUT.
+* There are 3 LUT with delay 2.
+
+* **Possibility 2**
+![image](https://user-images.githubusercontent.com/126642704/236380600-eab3fc6c-abd8-4216-bc1b-90fd70195d5d.png)
+
+* In this we have a 4 LUT with delay 3.
+* This is a bad way of mapping .
+
+
+
+
+
 
 ## XC4000X I/O  Block	Diagram 
 
