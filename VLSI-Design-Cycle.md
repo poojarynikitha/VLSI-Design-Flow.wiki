@@ -195,8 +195,11 @@
 ![image](https://user-images.githubusercontent.com/126642704/236118806-e237d63a-1657-497a-b5b2-161044947571.png)
 
 * **map the given netlist to look up table** 
-* **One way of mapping**
+* **Posibility 1**
+
 ![image](https://user-images.githubusercontent.com/126642704/236119171-365c27be-bd91-46c7-9593-547f398fb16d.png)
+
+* **Posibility 2**
 
 * Maximum up to 4 inputs and one output can be mapped to the LUT.
 * There are 3 LUT with delay 2.
